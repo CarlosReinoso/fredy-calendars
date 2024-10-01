@@ -3,8 +3,8 @@
   "description": "puppeteer as a service.",
   "version": "1.0.0",
   "scripts": {
-    "start": "node api/index.js",
-    "build": "echo 'No build step required'"
+    "start": "node init && node api/index.js",
+    "build": "node init && echo 'No build step required'"
   },
   "main": "index.js",
   "dependencies": {
